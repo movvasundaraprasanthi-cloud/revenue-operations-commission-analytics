@@ -1,0 +1,7 @@
+-- Logical table inventory for Revenue Operations Commission Analytics
+    -- Source table: pos_transactions
+-- Source table: sales_reps
+-- Source table: territory_mapping
+-- Source table: quota_plan
+-- Source table: commission_disputes
+    -- In a warehouse, define typed source tables here and load CSV extracts from data/raw.
