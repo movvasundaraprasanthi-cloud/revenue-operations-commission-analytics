@@ -1,6 +1,6 @@
 # Revenue Operations Commission Analytics
 
-    **6-second recruiter summary:** Revenue operations analytics project reconciling POS transactions, sales hierarchy, quota attainment, commission calculations, disputes, and executive-ready sales performance exports.
+    ** Revenue operations analytics project reconciling POS transactions, sales hierarchy, quota attainment, commission calculations, disputes, and executive-ready sales performance exports.
 
     ## Business Problem
     Organizations need reliable analytics that connect operational activity, data quality, exceptions, and stakeholder-ready KPIs. This project simulates Sales operations / commissions / quota / POS validation using realistic synthetic data and production-style analytics assets.
